@@ -1,0 +1,37 @@
+{
+  "safetensors": {
+    "prompts": 27,
+    "top1_matches": 27,
+    "max_abs_error": 0.0,
+    "mean_abs_error": 0.0,
+    "original_24_correct": 21
+  },
+  "mlx": {
+    "prompts": 27,
+    "top1_matches": 27,
+    "max_abs_error": 3.743171691894531e-05,
+    "mean_abs_error": 5.596808932750719e-06,
+    "original_24_correct": 21
+  },
+  "onnx": {
+    "prompts": 27,
+    "top1_matches": 27,
+    "max_abs_error": 5.221366882324219e-05,
+    "mean_abs_error": 6.486565780505771e-06,
+    "original_24_correct": 21
+  },
+  "gguf": {
+    "prompts": 27,
+    "top1_matches": 27,
+    "max_abs_error": 4.1961669921875e-05,
+    "mean_abs_error": 4.839550001634052e-06,
+    "original_24_correct": 21
+  },
+  "openvino": {
+    "prompts": 27,
+    "top1_matches": 27,
+    "max_abs_error": 0.00043201446533203125,
+    "mean_abs_error": 5.672025145031512e-05,
+    "original_24_correct": 21
+  }
+}

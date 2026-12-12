@@ -1,0 +1,11 @@
+__pycache__/
+.ruff_cache/
+.cache/
+.*.swp
+._*
+.DS_Store
+*.pt
+*.safetensors
+*.gguf
+*.bin
+*.onnx
