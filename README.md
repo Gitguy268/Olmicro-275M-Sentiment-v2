@@ -26,9 +26,11 @@ Download one ZIP from the GitHub release and unpack it, or download the Hugging 
 
 ```sh
 python -m pip install numpy tokenizers onnxruntime
-python run.py onnx --review "I would gladly buy another one."
+python run.py onnx --review "It worked perfectly on the first try."
 python run.py onnx --review "It broke the first time I used it."
 ```
+
+The examples return `positive` and `negative`, respectively. A known regression from v1 is “I would gladly buy another one.” V2 narrowly predicts `negative` for that sentence. It also misses “Every minute felt like an hour.” and “I want to go back next week.” on the original test.
 
 The runner wraps the text as `Review: {text}\nSentiment:` and picks the higher logit of ` negative` (8389) and ` positive` (6928). Use `--prompt` for the unrestricted next token. The runner accepts 1–64 tokens including the wrapper and rejects longer inputs.
 
